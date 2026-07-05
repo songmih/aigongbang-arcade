@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI공방 아케이드 플레이어</title>
+    <link rel="stylesheet" href="play.css" />
+  </head>
+  <body>
+    <header class="player-header">
+      <a class="brand" href="index.html" aria-label="AI공방 웹게임 아케이드로 이동">
+        <span class="brand-mark">AI</span>
+        <span>AI공방 웹게임 아케이드</span>
+      </a>
+      <a class="back-link" href="index.html">아케이드로 돌아가기</a>
+    </header>
+
+    <main class="player-shell">
+      <section class="game-info" aria-labelledby="gameTitle">
+        <div>
+          <p class="eyebrow">Arcade Player</p>
+          <h1 id="gameTitle">게임 정보를 불러오는 중입니다.</h1>
+          <p class="description" id="gameDescription"></p>
+        </div>
+
+        <div class="meta-grid" id="metaGrid" aria-label="게임 정보"></div>
+        <div class="badge-list" id="badgeList" aria-label="게임 배지"></div>
+        <p class="orientation-message" id="orientationMessage"></p>
+
+        <div class="player-actions">
+          <button id="fullscreenButton" type="button">전체화면</button>
+          <a id="openButton" class="button-link is-disabled" href="#" aria-disabled="true">새 창에서 열기</a>
+          <button id="reloadButton" type="button">다시 불러오기</button>
+          <a id="downloadButton" class="button-link download-button is-hidden" href="#">설치 파일 다운로드</a>
+        </div>
+
+        <p class="notice" id="noticeMessage">
+          모바일 Safari에서는 전체화면이 제한될 수 있습니다. 문제가 있으면 새 창에서 열기를 사용해보세요.
+        </p>
+      </section>
+
+      <section class="play-area" id="playArea" aria-label="게임 플레이 영역">
+        <div class="loading-message" id="loadingMessage">게임을 불러오는 중입니다...</div>
+        <div class="empty-player" id="emptyPlayer" hidden></div>
+        <iframe
+          id="gameFrame"
+          title="게임 플레이 화면"
+          allow="fullscreen; autoplay; gamepad; pointer-lock"
+          allowfullscreen>
+        </iframe>
+      </section>
+    </main>
+
+    <script src="play.js"></script>
+  </body>
+</html>
