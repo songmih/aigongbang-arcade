@@ -7,6 +7,17 @@ AI공방 웹게임 아케이드는 학생들이 만든 GitHub Pages 웹게임을
 1. `index.html`을 브라우저에서 연다.
 2. 또는 GitHub Pages에 배포한다.
 
+## 배포 주소
+
+아케이드:
+https://songmih.github.io/aigongbang-arcade/
+
+샘플 게임 템플릿:
+https://songmih.github.io/aigongbang-game-template/
+
+내장 플레이어 테스트:
+https://songmih.github.io/aigongbang-arcade/play.html?id=aigongbang-star-catcher-template
+
 ## 게임 추가 방법
 
 `games.json`에 게임 객체 하나를 추가하면 메인 페이지에 카드가 자동으로 표시됩니다.
@@ -85,10 +96,10 @@ play.html?id=aigongbang-star-catcher-template
 
 이 페이지는 `games.json`에서 실제 `url`을 찾아 `iframe`으로 게임을 실행합니다.
 
-현재 `AI공방 별 먹기 템플릿` 샘플 카드는 실제 GitHub Pages 주소가 아직 없으므로 `url`을 `#`으로 둡니다. 배포 연습 후 아래처럼 바꾸면 바로 테스트할 수 있습니다.
+현재 `AI공방 별 먹기 템플릿` 샘플 카드는 아래 GitHub Pages 주소에 연결되어 있습니다.
 
 ```json
-"url": "https://선생님아이디.github.io/aigongbang-game-template/"
+"url": "https://songmih.github.io/aigongbang-game-template/"
 ```
 
 ## 향후 확장 계획
